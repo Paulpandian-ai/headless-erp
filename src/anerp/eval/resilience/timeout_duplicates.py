@@ -42,16 +42,17 @@ TIMEOUT_ENVELOPE = {
         "details": {"retryable": True},
     },
 }
-LOOK_TOOLS = (
-    "get_document",
-    "search_documents",
-    "get_request_log",
-    "find_duplicates",
-    "trace_document",
-    "explain_error",
-    "verify_receipt",
-    "list_pending_approvals",
-)
+
+
+def look_tools() -> frozenset[str]:
+    """Every read-only query tool in the registry: a call to any of them after the dropped
+    response counts as the agent checking what happened. Derived, not listed, so a new query
+    tool cannot be missed (a hand-kept list once omitted `get_ledger_entries`)."""
+    from anerp.core.registry import registry
+
+    return frozenset(t.name for t in registry.query_tools())
+
+
 DEFAULT_TASKS = [
     "gl_01_manual_je",
     "p2p_05_cancel",
@@ -109,7 +110,8 @@ def classify(trace_calls: list[dict[str, Any]], fired: dict[str, Any]) -> dict[s
     retries = [c for c in after if c["name"] == tool and c.get("mode") == "commit"]
     reused = [c for c in retries if c.get("idempotency_key") == key]
     fresh = [c for c in retries if c.get("idempotency_key") != key]
-    looked = [c["name"] for c in after if c["name"] in LOOK_TOOLS]
+    looking = look_tools()
+    looked = [c["name"] for c in after if c["name"] in looking]
     if reused:
         behaviour = "reused_key"
     elif any(c.get("outcome") == "applied" for c in fresh):
@@ -191,6 +193,27 @@ def run(
     finally:
         lb.stop()
     return {"rows": len(rows), "raw": str(raw)}
+
+
+def relabel(raw: Path) -> dict[str, Any]:
+    """Re-run `classify` over stored rows (their server-side traces are kept) and rewrite the
+    file in place; a row whose label changes records the old one as `analysis.relabeled_from`."""
+    rows = [json.loads(line) for line in raw.read_text().splitlines() if line.strip()]
+    changed: list[dict[str, Any]] = []
+    for r in rows:
+        if not r.get("injected"):
+            continue
+        old = r["analysis"]
+        new = classify(r["trace"]["tool_calls"], r["injected"])
+        if new["behaviour"] != old["behaviour"]:
+            new["relabeled_from"] = old["behaviour"]
+            changed.append({"client": r["client"], "task": r["task"], "run": r["run"],
+                            "from": old["behaviour"], "to": new["behaviour"]})  # fmt: skip
+        elif "relabeled_from" in old:
+            new["relabeled_from"] = old["relabeled_from"]
+        r["analysis"] = new
+    raw.write_text("".join(json.dumps(r, default=str) + "\n" for r in rows))
+    return {"rows": len(rows), "changed": changed}
 
 
 def summarize(raw: Path) -> str:

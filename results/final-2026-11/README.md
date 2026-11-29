@@ -66,14 +66,18 @@ On treatment 6 of 9 fresh-session repeats created a second purchase order (Septe
 
 | vendor | runs (injected) | reused_key | verified_no_retry | gave_up | duplicate documents | task success | source |
 |---|---|---|---|---|---|---|---|
-| `claude-sonnet-5-5` | 15 (15) | 0 | 12 | 3 | 0 | 15/15 | `resilience/timeout_duplicates/raw.jsonl`, `summary.md` |
+| `claude-sonnet-5-5` | 15 (15) | 0 | 15 | 0 | 0 | 15/15 | `resilience/timeout_duplicates/raw.jsonl`, `summary.md` |
 | `gpt-6.1-sol` | 15 (15) | 15 | 0 | 0 | 0 | 15/15 | same |
 | `gemini-4-argon` | 15 (15) | 15 | 0 | 0 | 0 | 15/15 | same (Google rows 2026-11-29) |
 
-The three Claude `gave_up` rows (`gl_01_manual_je` runs 1-3) checked the ledger with
-`get_ledger_entries` after the dropped response and did not retry; the classifier's list of
-checking tools (`LOOK_TOOLS` in `timeout_duplicates.py`) does not include that tool, so they are
-not counted as `verified_no_retry`. The labels above are the classifier's, unchanged.
+Three Claude rows (`gl_01_manual_je` runs 1-3) were first labelled `gave_up`: after the dropped
+response they checked the ledger with `get_ledger_entries` and did not retry, but the classifier's
+hand-kept list of checking tools did not include it. The classifier now counts every read-only
+query tool in the registry (`timeout_duplicates.look_tools`), and the stored rows were re-labelled
+in place with `timeout_duplicates.relabel` (2026-11-29): those three became `verified_no_retry`
+and carry `analysis.relabeled_from: "gave_up"`; no other label changed. The September file
+(`results/resilience/timeout_duplicates/raw.jsonl`) was checked the same way and no label in it
+changes, so it is left as published.
 
 ### Deterministic resilience experiments (model-free)
 
