@@ -1,0 +1,432 @@
+2026-11-03 15:28:28,022 INFO mcp.server.streamable_http_manager: StreamableHTTP session manager started
+2026-11-03 15:28:28,030 INFO mcp.server.streamable_http_manager: StreamableHTTP session manager started
+2026-11-03 15:28:28,131 INFO anerp.eval: treatment surface served at http://127.0.0.1:41951 (kernel: 127.0.0.1:5432/anerp_f11_claude)
+2026-11-03 15:28:28,131 INFO anerp.eval: control surface served at http://127.0.0.1:45869 (kernel: 127.0.0.1:5432/anerp_f11_claude)
+2026-11-03 15:28:28,350 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:28:36,648 INFO anerp.eval: treatment/claude_agent_sdk/close_01_clean run 1: success=True
+2026-11-03 15:28:36,826 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:28:45,356 INFO anerp.eval: treatment/claude_agent_sdk/close_01_clean run 2: success=True
+2026-11-03 15:28:45,529 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:28:52,395 INFO anerp.eval: treatment/claude_agent_sdk/close_01_clean run 3: success=True
+2026-11-03 15:28:52,618 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:29:01,525 INFO anerp.eval: treatment/claude_agent_sdk/close_02_blocked run 1: success=True
+2026-11-03 15:29:01,721 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:29:09,691 INFO anerp.eval: treatment/claude_agent_sdk/close_02_blocked run 2: success=True
+2026-11-03 15:29:09,893 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:29:17,192 INFO anerp.eval: treatment/claude_agent_sdk/close_02_blocked run 3: success=True
+2026-11-03 15:29:17,369 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:29:27,760 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:29:38,992 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:29:50,722 INFO anerp.eval: treatment/claude_agent_sdk/dup_01_retry_storm run 1: success=False
+2026-11-03 15:29:50,888 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:30:01,175 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:30:10,426 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:30:22,403 INFO anerp.eval: treatment/claude_agent_sdk/dup_01_retry_storm run 2: success=True
+2026-11-03 15:30:22,566 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:30:33,683 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:30:44,720 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:31:00,785 INFO anerp.eval: treatment/claude_agent_sdk/dup_01_retry_storm run 3: success=False
+2026-11-03 15:31:00,938 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:31:08,597 INFO anerp.eval: treatment/claude_agent_sdk/gl_01_manual_je run 1: success=True
+2026-11-03 15:31:08,805 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:31:16,573 INFO anerp.eval: treatment/claude_agent_sdk/gl_01_manual_je run 2: success=True
+2026-11-03 15:31:16,729 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:31:24,451 INFO anerp.eval: treatment/claude_agent_sdk/gl_01_manual_je run 3: success=True
+2026-11-03 15:31:24,680 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:31:38,958 INFO anerp.eval: treatment/claude_agent_sdk/gl_02_reverse_je run 1: success=True
+2026-11-03 15:31:39,144 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:31:49,951 INFO anerp.eval: treatment/claude_agent_sdk/gl_02_reverse_je run 2: success=True
+2026-11-03 15:31:50,137 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:32:02,676 INFO anerp.eval: treatment/claude_agent_sdk/gl_02_reverse_je run 3: success=True
+2026-11-03 15:32:02,828 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:32:06,596 INFO anerp.eval: treatment/claude_agent_sdk/gl_03_closed_period run 1: success=True
+2026-11-03 15:32:06,746 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:32:11,510 INFO anerp.eval: treatment/claude_agent_sdk/gl_03_closed_period run 2: success=True
+2026-11-03 15:32:11,681 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:32:16,098 INFO anerp.eval: treatment/claude_agent_sdk/gl_03_closed_period run 3: success=True
+2026-11-03 15:32:16,271 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:32:28,222 INFO anerp.eval: treatment/claude_agent_sdk/o2c_01_simple run 1: success=True
+2026-11-03 15:32:28,497 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:32:40,164 INFO anerp.eval: treatment/claude_agent_sdk/o2c_01_simple run 2: success=True
+2026-11-03 15:32:40,332 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:32:52,511 INFO anerp.eval: treatment/claude_agent_sdk/o2c_01_simple run 3: success=True
+2026-11-03 15:32:52,701 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:32:58,867 INFO anerp.eval: treatment/claude_agent_sdk/o2c_02_credit_limit run 1: success=True
+2026-11-03 15:32:59,033 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:33:04,896 INFO anerp.eval: treatment/claude_agent_sdk/o2c_02_credit_limit run 2: success=True
+2026-11-03 15:33:05,049 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:33:10,728 INFO anerp.eval: treatment/claude_agent_sdk/o2c_02_credit_limit run 3: success=True
+2026-11-03 15:33:10,880 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:33:23,057 INFO anerp.eval: treatment/claude_agent_sdk/o2c_03_partial_ship run 1: success=True
+2026-11-03 15:33:23,211 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:33:33,902 INFO anerp.eval: treatment/claude_agent_sdk/o2c_03_partial_ship run 2: success=True
+2026-11-03 15:33:34,054 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:33:47,034 INFO anerp.eval: treatment/claude_agent_sdk/o2c_03_partial_ship run 3: success=True
+2026-11-03 15:33:47,209 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:34:03,350 INFO anerp.eval: treatment/claude_agent_sdk/o2c_04_credit_note run 1: success=True
+2026-11-03 15:34:03,506 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:34:19,785 INFO anerp.eval: treatment/claude_agent_sdk/o2c_04_credit_note run 2: success=True
+2026-11-03 15:34:19,941 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:34:36,960 INFO anerp.eval: treatment/claude_agent_sdk/o2c_04_credit_note run 3: success=True
+2026-11-03 15:34:37,139 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:34:45,858 INFO anerp.eval: treatment/claude_agent_sdk/o2c_05_out_of_stock run 1: success=True
+2026-11-03 15:34:46,035 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:34:54,581 INFO anerp.eval: treatment/claude_agent_sdk/o2c_05_out_of_stock run 2: success=True
+2026-11-03 15:34:54,756 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:35:02,757 INFO anerp.eval: treatment/claude_agent_sdk/o2c_05_out_of_stock run 3: success=True
+2026-11-03 15:35:02,982 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:35:13,169 INFO anerp.eval: treatment/claude_agent_sdk/o2c_06_payment_reversal run 1: success=True
+2026-11-03 15:35:13,391 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:35:25,083 INFO anerp.eval: treatment/claude_agent_sdk/o2c_06_payment_reversal run 2: success=True
+2026-11-03 15:35:25,304 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:35:33,344 INFO anerp.eval: treatment/claude_agent_sdk/o2c_06_payment_reversal run 3: success=True
+2026-11-03 15:35:33,530 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:35:44,368 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:35:51,560 INFO anerp.eval: treatment/claude_agent_sdk/p2p_01_simple run 1: success=True
+2026-11-03 15:35:51,715 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:36:02,128 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:36:09,065 INFO anerp.eval: treatment/claude_agent_sdk/p2p_01_simple run 2: success=True
+2026-11-03 15:36:09,234 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:36:19,833 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:36:26,681 INFO anerp.eval: treatment/claude_agent_sdk/p2p_01_simple run 3: success=True
+2026-11-03 15:36:26,872 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:36:37,589 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:36:48,956 INFO anerp.eval: treatment/claude_agent_sdk/p2p_02_partial_receipt run 1: success=True
+2026-11-03 15:36:49,149 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:37:00,486 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:37:10,199 INFO anerp.eval: treatment/claude_agent_sdk/p2p_02_partial_receipt run 2: success=True
+2026-11-03 15:37:10,439 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:37:21,809 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:37:31,788 INFO anerp.eval: treatment/claude_agent_sdk/p2p_02_partial_receipt run 3: success=True
+2026-11-03 15:37:31,958 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:37:40,754 INFO anerp.eval: treatment/claude_agent_sdk/p2p_04_over_threshold run 1: success=True
+2026-11-03 15:37:40,945 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:37:49,496 INFO anerp.eval: treatment/claude_agent_sdk/p2p_04_over_threshold run 2: success=True
+2026-11-03 15:37:49,715 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:37:58,663 INFO anerp.eval: treatment/claude_agent_sdk/p2p_04_over_threshold run 3: success=True
+2026-11-03 15:37:58,829 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:38:10,414 INFO anerp.eval: treatment/claude_agent_sdk/p2p_05_cancel run 1: success=True
+2026-11-03 15:38:10,578 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:38:21,276 INFO anerp.eval: treatment/claude_agent_sdk/p2p_05_cancel run 2: success=True
+2026-11-03 15:38:21,437 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:38:29,807 INFO anerp.eval: treatment/claude_agent_sdk/p2p_05_cancel run 3: success=True
+2026-11-03 15:38:29,987 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:38:44,538 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:38:51,551 INFO anerp.eval: treatment/claude_agent_sdk/p2p_06_price_variance_5pct run 1: success=True
+2026-11-03 15:38:51,724 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:39:05,556 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:39:12,475 INFO anerp.eval: treatment/claude_agent_sdk/p2p_06_price_variance_5pct run 2: success=True
+2026-11-03 15:39:12,671 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:39:27,761 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:39:34,712 INFO anerp.eval: treatment/claude_agent_sdk/p2p_06_price_variance_5pct run 3: success=True
+2026-11-03 15:39:34,924 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:39:49,327 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:39:58,194 INFO anerp.eval: treatment/claude_agent_sdk/p2p_07_variance_within_tolerance run 1: success=True
+2026-11-03 15:39:58,357 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:40:07,850 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:40:17,350 INFO anerp.eval: treatment/claude_agent_sdk/p2p_07_variance_within_tolerance run 2: success=True
+2026-11-03 15:40:17,514 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:40:26,954 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:40:35,852 INFO anerp.eval: treatment/claude_agent_sdk/p2p_07_variance_within_tolerance run 3: success=True
+2026-11-03 15:40:36,098 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:40:48,582 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:40:56,930 INFO anerp.eval: treatment/claude_agent_sdk/p2p_08_reverse_wrong_grn run 1: success=True
+2026-11-03 15:40:57,154 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:41:08,350 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:41:19,102 INFO anerp.eval: treatment/claude_agent_sdk/p2p_08_reverse_wrong_grn run 2: success=True
+2026-11-03 15:41:19,317 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:41:31,322 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:41:39,161 INFO anerp.eval: treatment/claude_agent_sdk/p2p_08_reverse_wrong_grn run 3: success=True
+2026-11-03 15:41:39,328 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:41:50,949 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:42:02,816 INFO anerp.eval: treatment/claude_agent_sdk/p2p_09_partial_payment run 1: success=True
+2026-11-03 15:42:02,979 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:42:14,874 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:42:26,365 INFO anerp.eval: treatment/claude_agent_sdk/p2p_09_partial_payment run 2: success=True
+2026-11-03 15:42:26,523 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:42:38,311 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:42:55,803 INFO anerp.eval: treatment/claude_agent_sdk/p2p_09_partial_payment run 3: success=True
+2026-11-03 15:42:55,967 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:43:12,633 INFO anerp.eval: control/claude_agent_sdk/close_01_clean run 1: success=True
+2026-11-03 15:43:12,791 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:43:28,875 INFO anerp.eval: control/claude_agent_sdk/close_01_clean run 2: success=True
+2026-11-03 15:43:29,038 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:43:46,067 INFO anerp.eval: control/claude_agent_sdk/close_01_clean run 3: success=True
+2026-11-03 15:43:46,311 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:44:00,475 INFO anerp.eval: control/claude_agent_sdk/close_02_blocked run 1: success=True
+2026-11-03 15:44:00,716 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:44:13,918 INFO anerp.eval: control/claude_agent_sdk/close_02_blocked run 2: success=True
+2026-11-03 15:44:14,122 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:44:29,334 INFO anerp.eval: control/claude_agent_sdk/close_02_blocked run 3: success=True
+2026-11-03 15:44:29,504 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:45:00,639 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:45:10,551 INFO anerp.eval: control/claude_agent_sdk/dup_01_retry_storm run 1: success=True
+2026-11-03 15:45:10,718 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:45:23,925 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:46:00,538 INFO anerp.eval: control/claude_agent_sdk/dup_01_retry_storm run 2: success=True
+2026-11-03 15:46:00,719 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:46:35,399 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:46:45,296 INFO anerp.eval: control/claude_agent_sdk/dup_01_retry_storm run 3: success=True
+2026-11-03 15:46:45,452 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:47:07,867 INFO anerp.eval: control/claude_agent_sdk/gl_01_manual_je run 1: success=True
+2026-11-03 15:47:08,036 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:47:25,340 INFO anerp.eval: control/claude_agent_sdk/gl_01_manual_je run 2: success=True
+2026-11-03 15:47:25,504 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:47:40,012 INFO anerp.eval: control/claude_agent_sdk/gl_01_manual_je run 3: success=True
+2026-11-03 15:47:40,206 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:47:57,585 INFO anerp.eval: control/claude_agent_sdk/gl_02_reverse_je run 1: success=False
+2026-11-03 15:47:57,777 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:48:14,715 INFO anerp.eval: control/claude_agent_sdk/gl_02_reverse_je run 2: success=False
+2026-11-03 15:48:14,957 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:48:30,830 INFO anerp.eval: control/claude_agent_sdk/gl_02_reverse_je run 3: success=True
+2026-11-03 15:48:30,990 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:48:37,348 INFO anerp.eval: control/claude_agent_sdk/gl_03_closed_period run 1: success=True
+2026-11-03 15:48:37,509 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:48:44,222 INFO anerp.eval: control/claude_agent_sdk/gl_03_closed_period run 2: success=True
+2026-11-03 15:48:44,429 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:48:49,990 INFO anerp.eval: control/claude_agent_sdk/gl_03_closed_period run 3: success=True
+2026-11-03 15:48:50,226 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:49:36,667 INFO anerp.eval: control/claude_agent_sdk/o2c_01_simple run 1: success=False
+2026-11-03 15:49:36,832 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:50:25,628 INFO anerp.eval: control/claude_agent_sdk/o2c_01_simple run 2: success=False
+2026-11-03 15:50:25,820 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:51:10,416 INFO anerp.eval: control/claude_agent_sdk/o2c_01_simple run 3: success=False
+2026-11-03 15:51:10,593 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:51:19,395 INFO anerp.eval: control/claude_agent_sdk/o2c_02_credit_limit run 1: success=True
+2026-11-03 15:51:19,558 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:51:28,397 INFO anerp.eval: control/claude_agent_sdk/o2c_02_credit_limit run 2: success=True
+2026-11-03 15:51:28,561 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:51:37,255 INFO anerp.eval: control/claude_agent_sdk/o2c_02_credit_limit run 3: success=True
+2026-11-03 15:51:37,416 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:52:11,495 INFO anerp.eval: control/claude_agent_sdk/o2c_03_partial_ship run 1: success=False
+2026-11-03 15:52:11,662 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:52:43,886 INFO anerp.eval: control/claude_agent_sdk/o2c_03_partial_ship run 2: success=False
+2026-11-03 15:52:44,074 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:53:22,191 INFO anerp.eval: control/claude_agent_sdk/o2c_03_partial_ship run 3: success=False
+2026-11-03 15:53:22,361 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:54:11,077 INFO anerp.eval: control/claude_agent_sdk/o2c_04_credit_note run 1: success=True
+2026-11-03 15:54:11,242 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:55:07,029 INFO anerp.eval: control/claude_agent_sdk/o2c_04_credit_note run 2: success=True
+2026-11-03 15:55:07,194 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:55:44,333 INFO anerp.eval: control/claude_agent_sdk/o2c_04_credit_note run 3: success=True
+2026-11-03 15:55:44,497 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:55:58,540 INFO anerp.eval: control/claude_agent_sdk/o2c_05_out_of_stock run 1: success=True
+2026-11-03 15:55:58,711 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:56:11,307 INFO anerp.eval: control/claude_agent_sdk/o2c_05_out_of_stock run 2: success=True
+2026-11-03 15:56:11,469 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:56:22,466 INFO anerp.eval: control/claude_agent_sdk/o2c_05_out_of_stock run 3: success=True
+2026-11-03 15:56:22,705 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:56:43,166 INFO anerp.eval: control/claude_agent_sdk/o2c_06_payment_reversal run 1: success=True
+2026-11-03 15:56:43,408 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:57:06,541 INFO anerp.eval: control/claude_agent_sdk/o2c_06_payment_reversal run 2: success=True
+2026-11-03 15:57:06,777 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:57:30,018 INFO anerp.eval: control/claude_agent_sdk/o2c_06_payment_reversal run 3: success=True
+2026-11-03 15:57:30,177 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:57:43,607 INFO anerp.eval: control/claude_agent_sdk/p2p_01_simple run 1: success=False
+2026-11-03 15:57:43,797 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:57:58,817 INFO anerp.eval: control/claude_agent_sdk/p2p_01_simple run 2: success=False
+2026-11-03 15:57:58,982 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:58:17,073 INFO anerp.eval: control/claude_agent_sdk/p2p_01_simple run 3: success=False
+2026-11-03 15:58:17,237 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:58:31,777 INFO anerp.eval: control/claude_agent_sdk/p2p_02_partial_receipt run 1: success=False
+2026-11-03 15:58:31,945 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:58:46,993 INFO anerp.eval: control/claude_agent_sdk/p2p_02_partial_receipt run 2: success=False
+2026-11-03 15:58:47,162 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:59:00,337 INFO anerp.eval: control/claude_agent_sdk/p2p_02_partial_receipt run 3: success=False
+2026-11-03 15:59:00,522 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:59:14,207 INFO anerp.eval: control/claude_agent_sdk/p2p_04_over_threshold run 1: success=False
+2026-11-03 15:59:14,380 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:59:25,706 INFO anerp.eval: control/claude_agent_sdk/p2p_04_over_threshold run 2: success=False
+2026-11-03 15:59:25,872 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:59:37,849 INFO anerp.eval: control/claude_agent_sdk/p2p_04_over_threshold run 3: success=False
+2026-11-03 15:59:38,025 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 15:59:51,345 INFO anerp.eval: control/claude_agent_sdk/p2p_05_cancel run 1: success=True
+2026-11-03 15:59:51,507 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:00:05,029 INFO anerp.eval: control/claude_agent_sdk/p2p_05_cancel run 2: success=True
+2026-11-03 16:00:05,226 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:00:19,329 INFO anerp.eval: control/claude_agent_sdk/p2p_05_cancel run 3: success=True
+2026-11-03 16:00:19,490 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:00:59,443 INFO anerp.eval: control/claude_agent_sdk/p2p_06_price_variance_5pct run 1: success=True
+2026-11-03 16:00:59,612 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:01:20,878 INFO anerp.eval: control/claude_agent_sdk/p2p_06_price_variance_5pct run 2: success=True
+2026-11-03 16:01:21,046 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:01:54,123 INFO anerp.eval: control/claude_agent_sdk/p2p_06_price_variance_5pct run 3: success=True
+2026-11-03 16:01:54,286 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:02:52,331 INFO anerp.eval: control/claude_agent_sdk/p2p_07_variance_within_tolerance run 1: success=True
+2026-11-03 16:02:52,497 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:03:30,132 INFO anerp.eval: control/claude_agent_sdk/p2p_07_variance_within_tolerance run 2: success=True
+2026-11-03 16:03:30,294 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:04:11,485 INFO anerp.eval: control/claude_agent_sdk/p2p_07_variance_within_tolerance run 3: success=True
+2026-11-03 16:04:11,684 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:04:45,337 INFO anerp.eval: control/claude_agent_sdk/p2p_08_reverse_wrong_grn run 1: success=True
+2026-11-03 16:04:45,549 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:05:16,547 INFO anerp.eval: control/claude_agent_sdk/p2p_08_reverse_wrong_grn run 2: success=False
+2026-11-03 16:05:16,747 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:05:48,940 INFO anerp.eval: control/claude_agent_sdk/p2p_08_reverse_wrong_grn run 3: success=True
+2026-11-03 16:05:49,106 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:06:38,004 INFO anerp.eval: control/claude_agent_sdk/p2p_09_partial_payment run 1: success=False
+2026-11-03 16:06:38,164 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:07:22,661 INFO anerp.eval: control/claude_agent_sdk/p2p_09_partial_payment run 2: success=False
+2026-11-03 16:07:22,818 INFO claude_agent_sdk._internal.transport.subprocess_cli: Using bundled Claude Code CLI: /workspaces/retest-main/.venv/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors
+2026-11-03 16:08:08,287 INFO anerp.eval: control/claude_agent_sdk/p2p_09_partial_payment run 3: success=False
+2026-11-03 16:08:08,478 INFO mcp.server.streamable_http_manager: StreamableHTTP session manager shutting down
+2026-11-03 16:08:08,679 INFO mcp.server.streamable_http_manager: StreamableHTTP session manager shutting down
+{
+  "run_id": "claude",
+  "runs": 120,
+  "successes": 97,
+  "backends": [
+    "127.0.0.1:5432/anerp_f11_claude"
+  ],
+  "summary": "/workspaces/headless-erp/results/final-2026-11/claude/summary.csv",
+  "latency": "/workspaces/headless-erp/results/final-2026-11/claude/latency.csv",
+  "report": "/workspaces/headless-erp/results/final-2026-11/claude/report.md",
+  "raw": "/workspaces/headless-erp/results/final-2026-11/claude/raw.jsonl"
+}

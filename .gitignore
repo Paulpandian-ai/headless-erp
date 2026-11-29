@@ -23,3 +23,4 @@ build/
 # Eval outputs (results/README.md is tracked)
 results/*
 !results/README.md
+!results/final-2026-11/
