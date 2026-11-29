@@ -54,8 +54,9 @@ mid tier is. From 2026-11 the choice is made by price, mechanically:
 > own pricing page, at standard-tier, short-context list prices per MTok. Each vendor's pick is the
 > candidate whose price is nearest to the other two vendors' picks, distance being the sum over
 > those two of |difference in input price| + |difference in output price|. Ties go to the candidate
-> that exactly matches another vendor's pick. The three picks are a fixed point of the rule: no
-> vendor can move closer to the other two.
+> that exactly matches another vendor's pick; a tie that remains is lost by the vendor's own
+> top-positioned model (the one its pricing page describes as its most capable). The three picks
+> are a fixed point of the rule: no vendor can move closer to the other two.
 
 Applied with the list prices of 2026-11-03:
 
@@ -76,6 +77,20 @@ candidates. Two things follow and are stated rather than hidden:
   to $1.50 / $7.50 on 2027-01-01); after that the same rule may pick differently, so a re-run must
   re-apply it to the prices of its own date. Without the exact-match tie-break, OpenAI's `sol` and
   `terra` would tie (any price between the other two minimises the summed distance equally).
+
+**Completion on 2026-11-29.** The Google arms stopped at 115 of 120 rows on 2026-11-03 (a Codespace
+stop), and the Google timeout runs had not started. Both were completed in place on 2026-11-29 with
+`--resume` on the same model and code (`gemini-4-argon`, `e4895f9`): five control rows
+(`p2p_08_reverse_wrong_grn` runs 2-3, `p2p_09_partial_payment` runs 1-3) and 15 timeout runs. Re-
+applying the rule that day: `gpt-6.2-sol` ($2 / $10, released 2026-11-02) had become OpenAI's
+current-generation pick, and Google listed `gemini-4-carbon` at the same $2 / $10 as
+`gemini-4-argon` (both until 2026-11-30, $4 / $20 from 2026-12-01). The exact-match tie-break does
+not separate two exact matches, so the second tie-break was added: Google describes Carbon as "our
+most capable reasoning model" and Argon as an "efficient Gemini 4 frontier reasoning model", so
+Argon keeps the pick. The November matrix therefore keeps its three models; `gpt-6.2-sol` is not
+used, and the rows completed on 2026-11-29 are dated as such in `raw.jsonl` (`started_at`).
+Sources, read 2026-11-29: https://aistudio.google.com/docs/pricing and
+https://developers.openai.com/api/docs/pricing, with each vendor's models endpoint.
 
 Sources, read 2026-11-03: Anthropic models endpoint and https://platform.claude.com/docs/en/about-claude/pricing
 (Sonnet 5.5: $2 input, $2.50 5-minute cache write, $0.10 cache hit (0.05x input; it read $0.20 on 2026-10-03), $10 output); https://developers.openai.com/api/docs/pricing;
