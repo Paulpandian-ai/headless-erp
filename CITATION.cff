@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use anerp or its evaluation results in research, please cite it as below."
 title: "anerp: an agent-native headless ERP kernel"
-version: 0.2.1
-date-released: 2026-10-03
+version: 0.3.0
+date-released: 2026-11-29
 license: Apache-2.0
 repository-code: "https://github.com/Paulpandian-ai/headless-erp"
 url: "https://github.com/Paulpandian-ai/headless-erp"
@@ -23,10 +23,11 @@ abstract: >
   over the Agent-to-Agent protocol. Every write is two-phase (simulate/commit), idempotent,
   receipted, policy-checked and event-emitting, on a single double-entry ledger. Built to
   test whether an ERP designed for agents yields higher agent task success and safety than
-  a UI-era ERP with an MCP wrapper. Release 0.2.1 includes the evaluation harness, the
-  tier-matched matrix results (claude-sonnet-5, gpt-5.6-terra, gemini-3.8-flash; two tool
-  surfaces; twenty tasks; three runs), the three resilience experiments, and the
-  pre-publication validation record, all described in REPRODUCIBILITY.md.
+  a UI-era ERP with an MCP wrapper. Release 0.3.0 adds the November 2026 re-test
+  (results/final-2026-11: claude-sonnet-5-5, gpt-6.1-sol, gemini-4-argon, chosen by a recorded
+  price rule; two tool surfaces; twenty tasks; three runs; the scripted oracle; the three
+  resilience experiments) and the harness guards it was run with, alongside the September
+  matrix (claude-sonnet-5, gpt-5.6-terra, gemini-3.8-flash), all described in REPRODUCIBILITY.md.
 authors:
   - name: "anerp contributors"
 keywords:

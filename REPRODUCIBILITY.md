@@ -8,8 +8,8 @@ them and how to produce them again.
 
 | | |
 |---|---|
-| Release | `v0.2.1` (git tag), GitHub release of the same name. `v0.2.0` is the release the matrix and resilience results were produced under; `v0.2.1` adds the framework verification pass, the pre-publication validation record and the harness guard that came out of it, and changes no result |
-| Commit | the `v0.2.1` tag points at `3a8a26a` (`git rev-parse v0.2.1^{}`); `main` has one later, metadata-only commit (`ede19bb`, DOI citations). The September results were not produced at a tag: each was produced by the commit listed per run below, all of them ancestors of `v0.2.0` (`1024788`, 2026-09-19), which is the first release that contains them |
+| Release | `v0.3.0` (git tag), GitHub release of the same name: adds the November 2026 re-test (`results/final-2026-11/`) and the harness changes it was run with (PRs #19, #20, #24). `v0.2.0` is the release the September matrix and resilience results first appeared in; `v0.2.1` added the framework verification pass and the pre-publication validation record and changed no result |
+| Commit | `git rev-parse v0.3.0^{}`. The November results were produced at `e4895f9` (see `results/final-2026-11/README.md`); the timeout classifier fix and re-label are `201222f`. The September results were each produced by the commit listed per run below, all ancestors of `v0.2.0` (`1024788`, 2026-09-19) |
 | Repository | https://github.com/Paulpandian-ai/headless-erp |
 | Archive / DOI | Zenodo concept DOI, always the latest version: https://doi.org/10.5281/zenodo.22848737. Version DOIs: v0.2.0 https://doi.org/10.5281/zenodo.22848738; v0.2.1 https://doi.org/10.5281/zenodo.23122991 |
 | License | Apache-2.0 |
@@ -171,7 +171,7 @@ nothing restarts it after the machine or Codespace is restarted.
 
 ```bash
 git clone https://github.com/Paulpandian-ai/headless-erp && cd headless-erp
-git checkout v0.2.1          # or v0.2.0 for the exact tree the results were produced under
+git checkout v0.3.0          # e4895f9 is the tree the November results were produced under; v0.2.0 the September ones
 uv sync --all-extras --dev
 uv venv .venv-adk --python 3.12 && uv pip install --python .venv-adk/bin/python google-adk "mcp<2"
 
