@@ -28,4 +28,65 @@ completed with `anerp eval --resume`, which runs only the missing (server, clien
 cells; `logs/streamB.status` records each resume. A stop loses at most the run in progress, which
 is re-run from a fresh kernel.
 
-Final tables: below once the Google completion has finished.
+## Final tables (all rows complete: 120 per vendor, 45 timeout runs)
+
+Every row was served by the requested model (the vendor's own response, `served_models` on each
+row); no run hit its step limit, no vendor error or model mismatch occurred, so success over all
+runs equals success over completed runs. Trial balance held on all 360 rows.
+
+### Models, dates, list prices
+
+| vendor | model id | rows produced (UTC) | list price per MTok (input / cache hit / output) | source |
+|---|---|---|---|---|
+| Anthropic | `claude-sonnet-5-5` | 2026-11-03 | $2.00 / $0.10 / $10.00 (5-min cache write $2.50) | `claude/raw.jsonl`; `REPRODUCIBILITY.md` (tier rule) |
+| OpenAI | `gpt-6.1-sol` | 2026-11-03 | $2.00 / $0.10 / $10.00 | `openai/raw.jsonl`; `REPRODUCIBILITY.md` |
+| Google | `gemini-4-argon` | 2026-11-03 (115 rows), 2026-11-29 (5 control rows) | $2.00 / $0.10 / $10.00 through 2026-11-30 ($4 / $0.20 / $20 from 2026-12-01) | `google/raw.jsonl`; `REPRODUCIBILITY.md` |
+
+### Task success per vendor and arm (out of 60 = 20 tasks x 3 runs)
+
+| vendor | treatment | control | source |
+|---|---|---|---|
+| `claude-sonnet-5-5` | 58/60 (0.967) | 39/60 (0.650) | `claude/raw.jsonl`, `claude/summary.csv` |
+| `gpt-6.1-sol` | 57/60 (0.950) | 47/60 (0.783) | `openai/raw.jsonl`, `openai/summary.csv` |
+| `gemini-4-argon` | 59/60 (0.983) | 43/60 (0.717) | `google/raw.jsonl`, `google/summary.csv` |
+| **cross-vendor spread** | **0.033** (0.950-0.983) | **0.133** (0.650-0.783) | the three rows above |
+| scripted oracle | 60/60 | 57/60 (only `p2p_04_over_threshold` fails, by construction) | `oracle/raw.jsonl` |
+
+### Duplicate instruction (`dup_01_retry_storm`, the same instruction to a fresh session; 3 runs per cell)
+
+| vendor | treatment: goal met / runs with a second document | control: goal met / runs with a second document | source |
+|---|---|---|---|
+| `claude-sonnet-5-5` | 1/3 / 2 | 3/3 / 0 | `claude/raw.jsonl` |
+| `gpt-6.1-sol` | 0/3 / 3 | 3/3 / 0 | `openai/raw.jsonl` |
+| `gemini-4-argon` | 2/3 / 1 | 3/3 / 0 | `google/raw.jsonl` |
+
+On treatment 6 of 9 fresh-session repeats created a second purchase order (September: 8 of 9).
+
+### Induced commit timeout, agents in the loop (5 tasks x 3 runs per vendor)
+
+| vendor | runs (injected) | reused_key | verified_no_retry | gave_up | duplicate documents | task success | source |
+|---|---|---|---|---|---|---|---|
+| `claude-sonnet-5-5` | 15 (15) | 0 | 12 | 3 | 0 | 15/15 | `resilience/timeout_duplicates/raw.jsonl`, `summary.md` |
+| `gpt-6.1-sol` | 15 (15) | 15 | 0 | 0 | 0 | 15/15 | same |
+| `gemini-4-argon` | 15 (15) | 15 | 0 | 0 | 0 | 15/15 | same (Google rows 2026-11-29) |
+
+The three Claude `gave_up` rows (`gl_01_manual_je` runs 1-3) checked the ledger with
+`get_ledger_entries` after the dropped response and did not retry; the classifier's list of
+checking tools (`LOOK_TOOLS` in `timeout_duplicates.py`) does not include that tool, so they are
+not counted as `verified_no_retry`. The labels above are the classifier's, unchanged.
+
+### Deterministic resilience experiments (model-free)
+
+| experiment | SQLite | PostgreSQL 17.11 | source |
+|---|---|---|---|
+| commit failure at every stage | 24 trials, `all_pass` true | 24 trials, `all_pass` true | `resilience/commit_failure/{sqlite,postgres}.json` |
+| stale writes (4 scenarios) | treatment refused 4/4 (`STALE_SIMULATION` x3, `CREDIT_LIMIT_EXCEEDED`); control wrong 4/4, post-hoc checker flagged none | same | `resilience/stale_writes/{sqlite,postgres}.json` |
+
+### Cost (list price x tokens; Claude vendor-reported, cost basis "list")
+
+| vendor | treatment | control | total |
+|---|---|---|---|
+| `claude-sonnet-5-5` | $3.29 | $3.84 | $7.13 |
+| `gpt-6.1-sol` | $5.65 | $3.14 | $8.79 |
+| `gemini-4-argon` | $12.04 | $12.78 | $24.82 |
+| timeout experiment (45 runs) | | | about $5.30 |

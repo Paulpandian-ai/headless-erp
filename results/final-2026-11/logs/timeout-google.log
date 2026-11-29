@@ -1,0 +1,230 @@
+2026-11-29 16:01:20,999 INFO mcp.server.streamable_http_manager: StreamableHTTP session manager started
+2026-11-29 16:01:24,514 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:01:24,518 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:01:24,620 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:01:30,952 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:01:30,969 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:01:39,028 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:01:45,279 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:01:51,999 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:02:04,064 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:02:09,708 INFO anerp.eval.resilience: google_adk/gl_01_manual_je run 1: reused_key (success=True, duplicates=0)
+2026-11-29 16:02:11,546 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:02:11,553 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:02:11,606 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:02:18,027 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:02:32,134 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:02:41,173 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:02:49,915 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:02:57,985 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:05,827 INFO anerp.eval.resilience: google_adk/gl_01_manual_je run 2: reused_key (success=True, duplicates=0)
+2026-11-29 16:03:07,722 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:07,728 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:07,759 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:13,822 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:13,828 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:23,789 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:31,150 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:36,473 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:41,997 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:50,748 INFO anerp.eval.resilience: google_adk/gl_01_manual_je run 3: reused_key (success=True, duplicates=0)
+2026-11-29 16:03:52,614 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:52,623 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:52,655 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:03:57,663 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:04:04,716 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:04:28,282 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:04:33,519 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:04:46,274 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:04:53,525 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:05:02,553 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:05:12,973 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:05:21,083 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:05:30,750 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:05:47,372 INFO anerp.eval.resilience: google_adk/o2c_01_simple run 1: reused_key (success=True, duplicates=0)
+2026-11-29 16:05:49,115 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:05:49,119 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:05:49,150 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:05:58,632 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:06:04,447 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:06:18,932 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:06:25,547 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:06:34,370 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:06:44,101 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:06:56,982 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:14,159 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:21,166 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:25,538 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:32,543 INFO anerp.eval.resilience: google_adk/o2c_01_simple run 2: reused_key (success=True, duplicates=0)
+2026-11-29 16:07:35,447 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:35,452 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:35,504 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:42,484 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:42,503 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:42,508 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:52,371 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:07:59,580 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:08:05,516 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:08:13,078 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:08:18,832 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:08:25,104 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:08:48,860 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:08:56,943 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:09:02,810 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:09:11,512 INFO anerp.eval.resilience: google_adk/o2c_01_simple run 3: reused_key (success=True, duplicates=0)
+2026-11-29 16:09:13,266 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:09:13,281 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:09:13,314 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:09:19,965 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:09:27,129 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:10:07,771 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:10:12,414 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:10:18,928 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:10:24,680 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:10:29,394 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:10:37,938 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:10:56,412 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:11:02,106 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:11:06,809 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:11:10,813 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:11:17,147 INFO anerp.eval.resilience: google_adk/o2c_04_credit_note run 1: reused_key (success=True, duplicates=0)
+2026-11-29 16:11:18,872 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:11:18,875 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:11:18,906 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:11:38,099 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:12:32,484 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:12:38,737 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:12:44,316 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:13:25,360 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:13:29,865 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:13:36,721 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:13:42,296 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:13:49,258 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:13:56,105 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:14:04,554 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:14:11,624 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:14:17,612 INFO anerp.eval.resilience: google_adk/o2c_04_credit_note run 2: reused_key (success=True, duplicates=0)
+2026-11-29 16:14:19,430 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:14:19,433 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:14:19,464 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:14:28,097 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:14:34,549 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:14:40,458 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:14:46,633 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:14:55,835 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:15:05,673 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:15:44,861 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:15:50,716 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:16:02,399 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:16:13,176 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:16:26,515 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:16:31,765 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:16:44,218 INFO anerp.eval.resilience: google_adk/o2c_04_credit_note run 3: reused_key (success=True, duplicates=0)
+2026-11-29 16:16:46,366 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:16:46,371 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:16:46,420 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:16:52,359 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:17:02,034 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:17:38,411 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:17:47,185 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:17:58,045 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:18:04,455 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:18:12,003 INFO anerp.eval.resilience: google_adk/p2p_05_cancel run 1: reused_key (success=True, duplicates=0)
+2026-11-29 16:18:13,927 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:18:13,931 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:18:13,961 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:18:27,474 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:18:36,386 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:18:45,806 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:18:57,882 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:19:08,645 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:19:16,196 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:19:53,955 INFO anerp.eval.resilience: google_adk/p2p_05_cancel run 2: reused_key (success=True, duplicates=0)
+2026-11-29 16:19:55,796 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:19:55,801 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:19:55,835 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:20:14,718 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:20:24,694 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:20:32,272 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:20:45,461 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:20:58,027 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:21:03,460 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:21:15,034 INFO anerp.eval.resilience: google_adk/p2p_05_cancel run 3: reused_key (success=True, duplicates=0)
+2026-11-29 16:21:16,958 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:21:16,961 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:21:16,993 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:21:27,428 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:21:27,434 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:21:43,288 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:21:52,446 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:21:58,763 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:22:07,136 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:22:21,212 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:22:34,279 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:22:41,540 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:22:41,550 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:22:55,035 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:22:55,039 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:22:55,070 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:23:05,645 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:23:05,646 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:23:14,490 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:23:23,234 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:23:30,828 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:23:43,930 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:23:51,637 INFO anerp.eval.resilience: google_adk/p2p_09_partial_payment run 1: reused_key (success=True, duplicates=0)
+2026-11-29 16:23:53,495 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:23:53,500 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:23:53,534 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:24:15,714 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:24:15,724 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:24:15,725 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:24:43,523 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:24:55,055 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:03,137 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:15,001 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:21,509 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:21,513 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:27,391 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:27,399 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:38,193 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:38,200 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:38,232 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:46,158 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:46,158 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:25:53,495 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:26:00,859 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:26:10,335 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:26:16,394 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:26:23,293 INFO anerp.eval.resilience: google_adk/p2p_09_partial_payment run 2: reused_key (success=True, duplicates=0)
+2026-11-29 16:26:25,090 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:26:25,096 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:26:25,132 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:26:41,954 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:26:41,971 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:26:58,329 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:27:41,775 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:27:48,087 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:28:14,178 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:16,309 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:16,314 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:22,820 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:22,825 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:36,172 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:36,175 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:36,212 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:41,504 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:41,512 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:49,468 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:29:58,855 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:30:08,194 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:30:13,908 INFO mcp.server.streamable_http: Terminating session: None
+2026-11-29 16:30:21,831 INFO anerp.eval.resilience: google_adk/p2p_09_partial_payment run 3: reused_key (success=True, duplicates=0)
+2026-11-29 16:30:22,027 INFO mcp.server.streamable_http_manager: StreamableHTTP session manager shutting down
+| client | runs | reused_key | new_key_duplicate | new_key_rejected | verified_no_retry | gave_up | not_injected | duplicate docs | task success |
+|---|---|---|---|---|---|---|---|---|---|
+| google_adk (gemini-4-argon) | 15 | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 15/15 |
+{
+  "rows": 15,
+  "raw": "/workspaces/headless-erp/results/final-2026-11/resilience-google/timeout_duplicates/raw.jsonl"
+}
