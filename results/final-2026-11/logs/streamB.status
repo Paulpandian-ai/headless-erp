@@ -1,3 +1,6 @@
 resumed 2026-11-03T19:37:41Z after Codespace stop ~18:50Z at 52 rows
 resumed 2026-11-03T21:36:25Z after Codespace stop ~20:30-20:42Z at 80 rows
 resumed 2026-11-29T15:44:13Z to finish in place (5 control runs + Google timeout) after Codespace stop ~2026-11-03T23:11Z at 115 rows
+google exit 0 2026-11-29T16:01:18Z
+timeout-google exit 0 2026-11-29T16:30:22Z
+merged 2026-11-29T16:31:13Z: resilience-google/timeout_duplicates (15 Google rows) appended to resilience/timeout_duplicates/raw.jsonl; summary.md regenerated
